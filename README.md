@@ -1,4 +1,4 @@
-⚖️ LexGuard Core
+﻿⚖️ LexGuard Core
 Automated, rigorous compliance auditing powered by agentic reasoning.
 
 LexGuard is an enterprise-grade Legal Compliance AI designed to ingest complex contractual documents and actively audit them for liabilities, termination risks, and compliance gaps.
@@ -43,8 +43,8 @@ Want to run LexGuard on your local machine?
 
 1. Clone the repository
 
-git clone https://github.com/KabeerKabeerKabeer/LexGuard-RAG.git
-cd LexGuard-RAG
+git clone https://github.com/KabeerKabeerKabeer/Lexgaurd-RAG.git
+cd Lexgaurd-RAG
 
 2. Install dependencies
 
